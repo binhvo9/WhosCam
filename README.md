@@ -1,5 +1,7 @@
 # WhosCam
 
+![Demo](assets/demo.png)
+
 Real-time person detection and counting using YOLOv8 and OpenCV.
 
 ## Features
